@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hema Nandini Bollikonda | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Hema Nandini Bollikonda — B.Tech CSE (AI & ML) student showcasing projects, technical skills, certifications, and software development work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hema Nandini Bollikonda | Portfolio" />
+  <meta property="og:description" content="Computer Science (AI & ML) Student | Software Developer | AI Enthusiast" />
+  <meta name="theme-color" content="#0d1117" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d1117'/%3E%3Ctext x='32' y='41' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%234db6e5'%3EH.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Clean Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================================================================
+       STICKY NAVIGATION BAR
+       ================================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">Hema<span class="dot">.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="./assets/Hema_Nandini_Bollikonda_Resume.pdf" download="Hema_Nandini_Bollikonda_Resume.pdf" class="btn-resume-nav" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         1. HERO SECTION (Left Content + Right Circular Glowing Portrait)
+         ================================================================ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">
+            Hema<br />
+            Nandini
+          </h1>
+          <p class="hero-role">
+            <span id="typingText">Software Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-bio">
+            Final-year B.Tech Computer Science (AI &amp; ML) student passionate about Software Development, Artificial Intelligence, Cloud Computing, and Cybersecurity. I enjoy building clean, reliable applications, solving real-world problems, and continuously learning technologies like Python, SQL, HTML, CSS, and MongoDB.
+          </p>
+          <div class="hero-buttons">
+            <a href="./assets/Hema_Nandini_Bollikonda_Resume.pdf" download="Hema_Nandini_Bollikonda_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Download Resume</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap reveal">
+          <div class="portrait-ring">
+            <img src="./assets/profile.jpg" alt="Hema Nandini Bollikonda" class="portrait-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. ABOUT ME SECTION (Left Narrative + Right 2x2 Stats)
+         ================================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>About Me</h2>
+          <p>Get to know me</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <h3>Computer Science Student | Software Developer | AI Enthusiast</h3>
+            <p>
+              I am a final-year B.Tech Computer Science &amp; Engineering (Artificial Intelligence &amp; Machine Learning) student at <strong>Sree Vahini Institute of Science and Technology (JNTUK)</strong> with a strong interest in Software Development, AI, Cloud Computing, and Cybersecurity. I enjoy building clean, modular Python applications with thoughtful user experience and reliable error handling.
+            </p>
+            <p>
+              My technical foundation includes <strong>Python, C, SQL, Data Structures, HTML, CSS, MongoDB, Git, and GitHub</strong>, complemented by certifications including <strong>NPTEL Cloud Computing (Silver Medal)</strong>, <strong>Cisco Ethical Hacker</strong>, and <strong>Tata GenAI Powered Data Analytics</strong>. I am eager to contribute, learn, and build impactful software solutions.
+            </p>
+          </div>
+
+          <div class="stats-grid reveal">
+            <div class="stat-card">
+              <div class="stat-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div class="stat-num">8.20</div>
+              <div class="stat-label">CGPA</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div class="stat-num">4+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </div>
+              <div class="stat-num">7+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div class="stat-num">2027</div>
+              <div class="stat-label">Graduation Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. SKILLS SECTION (Clean Centered 3-Column Icon Cards)
+         ================================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Skills</h2>
+          <p>Technologies I work with</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Python</h3>
+            <p>NumPy, Pygame, Pillow, CLI Tools &amp; Automation</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="10" x2="9" y2="20"/></svg>
+            </div>
+            <h3>HTML5 &amp; CSS3</h3>
+            <p>Responsive Layouts, Flexbox, Grid &amp; Clean UI</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>SQL &amp; MongoDB</h3>
+            <p>Database Queries, Relational &amp; NoSQL Basics</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+            </div>
+            <h3>C &amp; Data Structures</h3>
+            <p>Algorithmic Logic, Problem Solving &amp; Debugging</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+            </div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version Control, Repositories &amp; Documentation</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 0 6h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4z"/><circle cx="12" cy="10" r="1.5"/></svg>
+            </div>
+            <h3>AI &amp; Generative AI</h3>
+            <p>ML Foundations, Microsoft Copilot &amp; Data Analytics</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            </div>
+            <h3>Cloud Computing</h3>
+            <p>NPTEL Silver Medal · Virtualization &amp; Services</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p>Cisco Certified Ethical Hacker &amp; Privacy</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>VS Code &amp; Tools</h3>
+            <p>Error Handling, Testing &amp; Technical READMEs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. FEATURED PROJECTS SECTION (Clean 2-Column Visual Cards)
+         ================================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Featured Projects</h2>
+          <p>Some of my recent work</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 480 230" aria-hidden="true">
+                <defs>
+                  <radialGradient id="p1glow" cx="50%" cy="50%" r="45%">
+                    <stop offset="0%" stop-color="#4db6e5" stop-opacity="0.5"/>
+                    <stop offset="100%" stop-color="#101826" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="480" height="230" fill="#101826"/>
+                <circle cx="240" cy="112" r="120" fill="url(#p1glow)"/>
+                <g fill="#60cdf7">
+                  <circle cx="240" cy="112" r="3.2"/>
+                  <circle cx="216" cy="96" r="2.4" opacity="0.9"/>
+                  <circle cx="264" cy="94" r="2.4" opacity="0.9"/>
+                  <circle cx="212" cy="128" r="2.2" opacity="0.85"/>
+                  <circle cx="268" cy="126" r="2.2" opacity="0.85"/>
+                  <circle cx="240" cy="68" r="2.6" opacity="0.95"/>
+                  <circle cx="240" cy="156" r="2.5" opacity="0.9"/>
+                  <circle cx="182" cy="110" r="2" opacity="0.72"/>
+                  <circle cx="298" cy="110" r="2" opacity="0.72"/>
+                  <circle cx="195" cy="74" r="1.8" opacity="0.62"/>
+                  <circle cx="285" cy="76" r="1.8" opacity="0.62"/>
+                  <circle cx="194" cy="148" r="1.8" opacity="0.62"/>
+                  <circle cx="286" cy="150" r="1.8" opacity="0.62"/>
+                  <circle cx="144" cy="58" r="1.5" opacity="0.45"/>
+                  <circle cx="336" cy="60" r="1.5" opacity="0.45"/>
+                  <circle cx="136" cy="166" r="1.5" opacity="0.45"/>
+                  <circle cx="344" cy="164" r="1.5" opacity="0.45"/>
+                </g>
+                <g stroke="#4db6e5" stroke-opacity="0.22" stroke-width="1">
+                  <line x1="144" y1="58" x2="216" y2="96"/>
+                  <line x1="336" y1="60" x2="264" y2="94"/>
+                  <line x1="136" y1="166" x2="212" y2="128"/>
+                  <line x1="344" y1="164" x2="268" y2="126"/>
+                </g>
+                <text x="240" y="205" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12" text-anchor="middle" letter-spacing="1.2">35,000 PARTICLES · 60 FPS RENDERING</text>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Shiva Particle Animation</h3>
+              <p>Interactive fullscreen 60 FPS visual rendering engine simulating 35,000 dynamic particles converging smoothly into a target image using NumPy, Pygame, and graceful error handling.</p>
+              <div class="tech-pills">
+                <span>Python</span>
+                <span>Pygame</span>
+                <span>NumPy</span>
+                <span>Pillow</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/hemanandinibollikonda-oss/Shiva-Particle-Animation" target="_blank" rel="noopener noreferrer" class="btn-proj-solid">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://github.com/hemanandinibollikonda-oss/Shiva-Particle-Animation#readme" target="_blank" rel="noopener noreferrer" class="btn-proj-outline">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 480 230" aria-hidden="true">
+                <rect width="480" height="230" fill="#101826"/>
+                <rect x="34" y="26" width="412" height="178" rx="12" fill="#162133" stroke="#2c3e55" stroke-width="1.5"/>
+                <circle cx="56" cy="46" r="5" fill="#4db6e5"/>
+                <circle cx="74" cy="46" r="5" fill="#334155"/>
+                <circle cx="92" cy="46" r="5" fill="#334155"/>
+                <line x1="34" y1="62" x2="446" y2="62" stroke="#243247"/>
+                <g font-family="monospace" font-size="13" fill="#60cdf7">
+                  <text x="64" y="96">   ..::++**##@@##**++::..</text>
+                  <text x="64" y="118" fill="#4db6e5"> .:+*#%%@@@@@@@@@@@@%%#*+:.</text>
+                  <text x="64" y="140" fill="#93d9f5">:+%@%#**+++====+++**#%@%#+:</text>
+                  <text x="64" y="162" fill="#4db6e5"> .:+*#%@%%##****##%%@%#*+:.</text>
+                  <text x="64" y="184" fill="#94a3b8">$ 24-bit ANSI True-Color CLI</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Krishna ASCII Art Generator</h3>
+              <p>Python CLI utility that detects live terminal dimensions via <code>shutil</code>, resizes images proportionally, computes per-pixel brightness, and renders 24-bit ANSI true-color ASCII art.</p>
+              <div class="tech-pills">
+                <span>Python</span>
+                <span>Pillow</span>
+                <span>Shutil</span>
+                <span>ANSI Color</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/hemanandinibollikonda-oss/Krishna-ASCII-Art" target="_blank" rel="noopener noreferrer" class="btn-proj-solid">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://github.com/hemanandinibollikonda-oss/Krishna-ASCII-Art#readme" target="_blank" rel="noopener noreferrer" class="btn-proj-outline">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 480 230" aria-hidden="true">
+                <rect width="480" height="230" fill="#101826"/>
+                <rect x="34" y="30" width="194" height="170" rx="12" fill="#162133" stroke="#2c3e55"/>
+                <text x="54" y="64" fill="#4db6e5" font-family="monospace" font-size="13" font-weight="600">Python_Program/</text>
+                <rect x="54" y="84" width="136" height="9" rx="4.5" fill="#2c4a6e"/>
+                <rect x="54" y="106" width="110" height="9" rx="4.5" fill="#4db6e5" opacity="0.8"/>
+                <rect x="54" y="128" width="148" height="9" rx="4.5" fill="#243a56"/>
+                <rect x="54" y="150" width="102" height="9" rx="4.5" fill="#38bdf8" opacity="0.65"/>
+                <rect x="252" y="30" width="194" height="170" rx="12" fill="#162133" stroke="#2c3e55"/>
+                <text x="272" y="64" fill="#4db6e5" font-family="monospace" font-size="13" font-weight="600">Nested-loops/</text>
+                <text x="272" y="98" fill="#60cdf7" font-family="monospace" font-size="14">*  *  *  *  *</text>
+                <text x="272" y="122" fill="#4db6e5" font-family="monospace" font-size="14">*  *  *  *</text>
+                <text x="272" y="146" fill="#93c5fd" font-family="monospace" font-size="14">*  *  *</text>
+                <text x="272" y="170" fill="#64748b" font-family="monospace" font-size="14">*  *</text>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Python Problem-Solving Suite</h3>
+              <p>Structured, version-controlled repositories covering iterative algorithms, nested loop patterns, conditional logic, and disciplined debugging of core Python programs.</p>
+              <div class="tech-pills">
+                <span>Python</span>
+                <span>Algorithms</span>
+                <span>Git</span>
+                <span>GitHub</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/hemanandinibollikonda-oss/Python_Program" target="_blank" rel="noopener noreferrer" class="btn-proj-solid">Python_Program</a>
+                <a href="https://github.com/hemanandinibollikonda-oss/Nested-loops" target="_blank" rel="noopener noreferrer" class="btn-proj-outline">Nested-loops</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 480 230" aria-hidden="true">
+                <rect width="480" height="230" fill="#101826"/>
+                <rect x="42" y="28" width="396" height="174" rx="14" fill="#162133" stroke="#2c3e55"/>
+                <text x="68" y="60" fill="#f8fafc" font-family="Poppins, sans-serif" font-size="14" font-weight="700">Hema<tspan fill="#4db6e5">.</tspan></text>
+                <rect x="290" y="48" width="44" height="12" rx="6" fill="#243247"/>
+                <rect x="344" y="46" width="68" height="16" rx="8" fill="#4db6e5"/>
+                <rect x="68" y="92" width="144" height="22" rx="5" fill="#f8fafc" opacity="0.9"/>
+                <rect x="68" y="124" width="190" height="10" rx="5" fill="#4db6e5" opacity="0.8"/>
+                <rect x="68" y="144" width="166" height="8" rx="4" fill="#475569"/>
+                <rect x="68" y="164" width="90" height="18" rx="6" fill="#4db6e5"/>
+                <circle cx="348" cy="134" r="46" fill="#1e293b" stroke="#4db6e5" stroke-width="3"/>
+                <text x="348" y="141" fill="#e2e8f0" font-family="Poppins, sans-serif" font-size="22" font-weight="700" text-anchor="middle">HN</text>
+              </svg>
+            </div>
+            <div class="project-content">
+              <h3>Personal Developer Portfolio</h3>
+              <p>Clean, modern dark-theme portfolio website designed for recruiters, featuring smooth active navigation, responsive grid layouts, typing animation, and direct resume download.</p>
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/hemanandinibollikonda-oss" target="_blank" rel="noopener noreferrer" class="btn-proj-solid">GitHub</a>
+                <a href="#home" class="btn-proj-outline">Live Preview</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. CERTIFICATIONS & ACHIEVEMENTS (Compact Clean Grid)
+         ================================================================ -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Certifications</h2>
+          <p>Credentials &amp; academic highlights</p>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card reveal">
+            <span class="cert-tag">NPTEL · Silver Medal</span>
+            <h3>Cloud Computing</h3>
+            <p>Cloud service models, virtualization, and infrastructure fundamentals.</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <span class="cert-tag">Cisco Networking Academy · 2026</span>
+            <h3>Ethical Hacker</h3>
+            <p>Ethical hacking principles, vulnerability awareness, and security practices.</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <span class="cert-tag">NPTEL</span>
+            <h3>Privacy &amp; Security in Online Social Media</h3>
+            <p>User privacy protection, threat analysis, and platform security.</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <span class="cert-tag">NPTEL</span>
+            <h3>The Joy of Computing using Python</h3>
+            <p>Python programming fundamentals and computational problem solving.</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <span class="cert-tag">Tata (Forage) · 2026</span>
+            <h3>GenAI Powered Data Analytics</h3>
+            <p>Exploratory data analysis, risk profiling, and AI-based prediction.</p>
+          </div>
+
+          <div class="cert-card reveal">
+            <span class="cert-tag">Microsoft, IBM &amp; Infosys · 2026</span>
+            <h3>AI &amp; Generative AI Essentials</h3>
+            <p>Career Essentials in GenAI, Microsoft Copilot, and Responsible AI.</p>
+          </div>
+        </div>
+
+        <div class="edu-strip reveal">
+          <div class="edu-item">
+            <span class="edu-year">2023 – 2027</span>
+            <strong>B.Tech CSE (AI &amp; ML)</strong>
+            <span>Sree Vahini Institute of Science &amp; Technology (JNTUK) · CGPA 8.20</span>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2023</span>
+            <strong>Intermediate (12th)</strong>
+            <span>Sri Srinivasa Junior College · CGPA 9.27</span>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">SSLC (10th)</span>
+            <strong>Secondary Education</strong>
+            <span>ACHRZPHS, Kanumuru · 94.5%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. CONTACT ME SECTION (Clean Centered Card Grid)
+         ================================================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Contact Me</h2>
+          <p>Let's Connect</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:hemanandinibollikonda@gmail.com" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3>Email</h3>
+            <p>hemanandinibollikonda@gmail.com</p>
+          </a>
+
+          <a href="tel:+917659094177" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3>Phone</h3>
+            <p>+91 7659094177</p>
+          </a>
+
+          <div class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Location</h3>
+            <p>NTR District, Andhra Pradesh, India</p>
+          </div>
+
+          <a href="https://github.com/hemanandinibollikonda-oss" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            </div>
+            <h3>GitHub</h3>
+            <p>github.com/hemanandinibollikonda-oss</p>
+          </a>
+
+          <a href="https://www.linkedin.com/in/hema-nandini-bollikonda-ba90ab312" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </div>
+            <h3>LinkedIn</h3>
+            <p>hema-nandini-bollikonda</p>
+          </a>
+
+          <div class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Availability</h3>
+            <p>Open to Bangalore / Hybrid / Remote</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Hema Nandini Bollikonda | Designed &amp; Developed with <span class="heart" aria-label="love">❤️</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
